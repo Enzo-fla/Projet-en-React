@@ -1,3 +1,9 @@
+# Projet en react – Junia XP 2025–2026
+
+**Titre :** Développement en React  
+**Auteur :** Enzo Flament  
+**Objectif :** Réaliser une application web complète.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
